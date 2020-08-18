@@ -1,9 +1,11 @@
-Welcome to the codeceptjsExample wiki!
+# Welcome to the codeceptjsExample wiki!
 
 To run the test type below on command line
 
-npm install 
+`npm install `
 To install all the dependencies required
 
-npm test
+`npm test`
 To start the test command mentioned in the package.json
+
+Test execution report will be created in output folder
