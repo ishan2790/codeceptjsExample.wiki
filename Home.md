@@ -1,0 +1,9 @@
+Welcome to the codeceptjsExample wiki!
+
+To run the test type below on command line
+
+npm install 
+To install all the dependencies required
+
+npm test
+To start the test command mentioned in the package.json
